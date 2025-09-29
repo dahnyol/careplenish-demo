@@ -1,0 +1,822 @@
+/* Reset some default styles */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+/******************Nav Bar styling******************************************/
+.nav-container {
+    background-color: #0078d4; 
+    position: sticky;
+    top: 0;
+    min-height: 75px;
+    z-index: 1000;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between; /* space between left group and logo */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-logo {
+  max-height: 50px; /* fixed size smaller than navbar height */
+  margin: 1rem 0 0 5rem;
+}
+
+.nav-button {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: background 0.3s ease;
+}
+
+.nav-button:hover {
+  color: #b6b4b4;
+}
+
+.nav-buttons a#book-button {
+  background-color: #11a78e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 100px; 
+}
+
+.nav-buttons a#book-button:hover {
+  background-color: #005a9e;
+}
+
+
+/******************Home Page styling******************************************/
+
+/* Style for page-body-landing*/
+.page-body-landing {
+    display: flex;
+    min-height: calc(100vh - 75px);
+    flex-direction: column;       /* stack h3 above h1 */
+    justify-content: center;      /* vertical center */
+    align-items: center;          /* horizontal center */
+    text-align: center;
+
+    background-image: url('images/spongebob.jpg');
+    background-size: cover;
+    height: 100vh;
+    padding:0;
+    margin:0;
+}
+
+.page-body-landing h3 {
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.page-body-landing h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 2.5rem;
+  color: black;
+}
+
+.landing-button {
+    display: inline-block;       
+    padding: 0.625rem 1.25rem;    /* 10px 20px equivalent */
+    margin-top: 1rem;             /* ~16px space above the button */
+    background-color: #2e6cc9;    
+    color: white;                 
+    text-decoration: none;        
+    border-radius: 0.3125rem;     /* 5px equivalent */
+    transition: background-color 0.3s ease;
+}
+
+.landing-button:hover {
+    background-color: #225db6;    
+}
+
+
+/* Style for page-body-about */
+.page-body-about {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-body-about header.major {
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    margin-bottom: 20px; /* Space between header and card */
+}
+
+.about-card {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.about-image {
+    flex: 1 1 40%;
+        padding: 1.25rem; 
+}
+
+.about-image img {
+    width: 100%;
+    height: auto; /* Let height adjust naturally */
+    object-fit: cover;
+    border-radius: 0.5rem; 
+    display: block;
+}
+
+.about-content {
+    flex: 1 1 60%;
+    padding: 6.25rem; 
+}
+
+.about-content h3 {
+    margin-bottom: 10px;
+}
+
+.about-content p {
+    font-weight: 100;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .about-card {
+        flex-direction: column;
+    }
+    .about-image, .about-content {
+        flex: 1 1 100%;
+    }
+}
+
+.story-href {
+    display: inline-block;       
+    padding: 0.625rem 1.25rem;    /* 10px 20px equivalent */
+    margin-top: 1rem;             /* ~16px space above the button */
+    background-color: #2e6cc9;    
+    color: white;                 
+    text-decoration: none;        
+    border-radius: 0.3125rem;     /* 5px equivalent */
+    transition: background-color 0.3s ease;
+}
+
+.story-href:hover {
+    background-color: #225db6;    
+}
+
+
+/* page-body-services */
+.page-body-services {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.page-body-services header.major h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Grid layout for features */
+.page-body-services .features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* always 2 equal columns */
+    gap: 2rem; 
+}
+
+/* Each service card */
+.page-body-services article {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.page-body-services article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Icon styling */
+.page-body-services .icon {
+    font-size: 2.5rem;
+    color: #61ffca; /* Accent color */
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+/* Text styling */
+.page-body-services h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.page-body-services p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+
+/* Testimonials styling */
+/* Section container */
+.testimonials-section {
+    position: relative;
+    overflow: hidden;
+    background-color: #111827; 
+    padding: 6rem 1.5rem; /* px-6 py-24 */
+}
+
+/* Container */
+.container {
+    max-width: 80rem; /* 1280px */
+    margin: 0 auto; /* Centers the container horizontally */
+}
+
+.testimonials-section .container h3 {
+    font-size: x-large;
+    color: white;
+    text-align: center;
+}
+
+/* Logo */
+.logo {
+    display: block;
+    margin: 0 auto;
+    height: 3rem;
+}
+
+/* Testimonials grid */
+.testimonials-grid {
+    margin-top: 4rem;
+    display: grid;
+    gap: 3rem;
+}
+
+@media (min-width: 640px) {
+    .testimonials-grid {
+        margin-top: 5rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Testimonial card */
+.testimonial blockquote {
+    text-align: center;
+    font-weight: 600;
+    color: white;
+    font-size: 1.125rem;
+}
+
+.testimonial figcaption {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.avatar {
+    display: block;
+    margin: 0 auto;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+}
+
+.author-info {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+}
+
+.author-name {
+    font-weight: 600;
+    color: white;
+}
+
+.author-role {
+    color: #9ca3af; 
+}
+
+.dot {
+    width: 3px;
+    height: 3px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+
+/* Areas Served */
+.areas-served {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    text-align: center; /* cascades to all child text */
+}
+
+.areas-served .container {
+    max-width: 800px; /* narrower than section if desired */
+    margin: 0 auto;
+}
+
+.areas-served h2 {
+    color: green;
+    font-size: large;
+    margin-bottom: 0.5rem;
+}
+
+.areas-served h3 {
+    font-size:  x-large;
+    margin-bottom: 1rem;
+}
+
+.areas-served p {
+    color: grey;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Last card styling */
+section.last-card {
+    background-color: #f5f5f5;
+    padding: 6rem;
+}
+
+section.last-card .container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    padding: 2rem;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+section.last-card h1 {
+    font-size: xx-large;
+    padding: 1rem;
+}
+
+section.last-card p {
+    font-size: large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 1rem;
+}
+
+section.last-card a {
+    display: inline-block;       
+    padding: 0.625rem 1.25rem;    /* 10px 20px equivalent */
+    margin-top: 1rem;             /* ~16px space above the button */
+    background-color: #2e6cc9;    
+    color: white;                 
+    text-decoration: none;        
+    border-radius: 0.3125rem;     /* 5px equivalent */
+    transition: background-color 0.3s ease;
+}
+
+section.last-card a:hover {
+    background-color: #225db6;   
+}
+
+
+
+/***************************** Footer styling ********************************/
+section.footer {
+    background-color: darkslategray;
+    display: flex;
+    justify-content: space-between; /* space out the three columns */
+    align-items: flex-start; /* align to top */
+    gap: 2rem; /* space between columns */
+    padding: 2rem;
+    color: white; /* text color for contrast */
+    flex-wrap: wrap; /* allow stacking on small screens */
+}
+
+section.footer address,
+section.footer nav,
+section.footer p {
+    flex: 1; /* each takes equal width */
+    min-width: 200px; /* prevents columns from getting too narrow */
+}
+
+section.footer address {
+    font-style: normal; 
+    line-height: 1.5;
+}
+
+section.footer a {
+    color: lightblue;
+    text-decoration: none;
+}
+
+section.footer a:hover {
+    text-decoration: underline;
+}
+
+section.footer .social-links {
+    list-style: none;
+}
+
+section.footer .social-links li {
+    margin-bottom: 0.5rem;
+}
+
+section.footer p {
+    line-height: 1.6;
+}
+
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    height: auto; 
+  }
+
+  .nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  .nav-buttons button.nav-button {
+    margin-right: 0;
+  }
+}
+
+
+
+/******************About page styling******************************************/
+.about-page {
+    text-align: left;
+    align-items: center;
+    padding: 2rem 5rem;
+}
+
+.about-page-header h1 {
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bold;
+    padding-top: 3rem;
+    padding-bottom: 2.5rem;
+}
+
+.about-page h3 {
+    font-size: x-large;
+    padding: 1.5rem;
+}
+
+.about-page p, .about-page ul {
+    padding-left: 1.5rem;
+    color: rgb(75, 75, 75);
+}
+
+.about-why-us li {
+    padding-bottom: 2.5rem;
+    list-style: inside;
+}
+
+.about-our-team,
+.about-contact-us {
+    text-align: center;
+}
+
+.about-contact-us a {
+    color: rgb(38, 38, 247);
+}
+
+.about-ceo {
+    display: flex;
+    justify-content: center;
+}
+
+.about-ceo span {
+    text-align: center;
+    padding-top: 1.5rem;
+}
+
+.about-ceo img {
+    padding: 1.5rem;
+}
+
+.about-faq {
+    padding: 3rem;
+    text-align: left;
+}
+
+.faq-item summary {
+    font-size: large;
+    font-weight:600;
+    cursor: pointer;
+}
+
+.services-href {
+    display: inline-block;       
+    padding: 0.625rem 1.25rem;    /* 10px 20px equivalent */
+    margin-top: 1rem;             /* ~16px space above the button */
+    background-color: #2e6cc9;    
+    color: white;                 
+    text-decoration: none;        
+    border-radius: 0.3125rem;     /* 5px equivalent */
+    transition: background-color 0.3s ease;
+}
+
+.services-href:hover {
+    background-color: #225db6;    
+}
+
+
+/******************Services Page styling***********************************************/
+/* Base card styles */
+.services-card,
+.services-card-2 {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.services-card h2 {
+    color:#0078d4;
+}
+
+.services-card h3, .services-card-2 h3 {
+    font-size: 3rem;
+}
+
+.services-card p , .services-card-2 p {
+    font-size: 1.25rem;
+}
+
+.services-card {
+    background-image: url(/images/hanwoo.jpeg);
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+}
+
+.services-card-2 {
+  flex-direction: row-reverse;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 3rem;
+}
+
+.services-content,
+.services-image {
+  flex: 1 1 50%;
+}
+
+.services-content {
+  padding: 2rem;
+}
+
+.services-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Stack vertically on mobile */
+@media (max-width: 768px) {
+  .services-card,
+  .services-card-2 {
+    flex-direction: column;
+  }
+}
+
+.services-iv-packages {
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 1200px;
+}
+
+.services-iv-packages .features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.services-iv-packages h2 {
+    font-size: 2rem;
+    padding: 1.5rem;
+}
+
+.services-iv-packages .features article {
+  flex: 1 1 calc(33.333% - 2rem); /* 3 per row */
+  background: #fff; /* optional for card look */
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.services-iv-packages .features article i {
+    font-size: 4rem;
+}
+
+.services-iv-packages .features article h3 {
+    font-size: 1.75rem;
+    color: rgb(1, 85, 5);
+}
+
+/* Tablet: 2 per row */
+@media (max-width: 992px) {
+  .services-iv-packages .features article {
+    flex: 1 1 calc(50% - 2rem);
+  }
+}
+
+/* Mobile: 1 per row */
+@media (max-width: 600px) {
+  .services-iv-packages .features article {
+    flex: 1 1 100%;
+  }
+}
+
+.common-questions {
+    background-color: #22577a;
+    padding: 2rem;
+}
+
+.common-questions h2,
+.common-questions p {
+    text-align: center;
+    color: white;
+}
+
+.common-questions p {
+    padding-bottom: 2.5rem;
+}
+
+.common-questions .container {
+    background-color: white;
+    width: clamp(300px, 90%, 750px);
+    color: #22577a;
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 1rem auto;
+}
+
+/* style each question container */
+.common-questions .container details.faq-item {
+  border: 1px solid rgb(177, 177, 177);
+  border-radius: 5px;
+  margin: 1rem 0;
+  overflow: hidden;
+}
+
+/* remove default marker and make summary flex */
+.common-questions .container details.faq-item summary {
+  list-style: none; /* for Firefox */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  cursor: pointer;
+  font-size: 1.2rem;
+  background: white;
+}
+
+/* hide the built-in arrow */
+.common-questions .container details.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* plus/minus from Font Awesome */
+.common-questions .container details.faq-item summary::after {
+  content: "\f067"; /* fa-plus */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: #22577a;
+}
+
+/* when open, switch to minus */
+.common-questions .container details.faq-item[open] summary::after {
+  content: "\f068"; /* fa-minus */
+}
+
+
+.common-questions .container details.faq-item p {
+  padding: 0 1rem 1rem;
+  margin: 0;
+  font-size: 1rem;
+  color: black;
+  text-align: left;
+}
+
+
+/******************Contact us page styling******************************************/
+/* Center container and add padding for top, bottom, and sides */
+section.contact-us .container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+section.contact-us .container h1 {
+    font-size: xx-large;
+}
+
+/* Use grid to lay out form fields: two columns with gaps */
+.form-contact-us {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+
+/* Make each field fill its grid cell */
+.form-contact-us input,
+.form-contact-us textarea {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: rgb(238, 238, 238);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Name and Email stay side-by-side */
+#name { grid-column: 1; }
+#email { grid-column: 2; }
+
+/* Phone spans full width below name/email */
+#phone { grid-column: 1 / -1; }
+
+/* Textarea spans full width */
+#body {
+  grid-column: 1 / -1;
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Submit button spans full width and left-aligns */
+.form-contact-us button {
+  grid-column: 1 / -1;
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 0.3125rem;
+  background-color: #2e6cc9;
+  color: #fff;
+  justify-self: end;
+  transition: background-color 0.3s ease;
+}
+
+.form-contact-us button:hover {
+    background-color: #225db6;    
+}
+
+/* Responsive: stack to single column on narrow viewports */
+@media (max-width: 600px) {
+  .form-contact-us {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-address {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  padding: 2rem 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.form-address span {
+    font-weight: bold;
+}
